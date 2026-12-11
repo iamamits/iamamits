@@ -35,7 +35,7 @@ Not screenshots. A GitHub Action pings my live products every 30 minutes and ren
 
 <div align="center">
 <a href="https://edusaarthi.app">
-  <img src="assets/edusaarthi.png" width="100%" alt="Live production status of EduSaarthi and Dhanwala" />
+  <img src="assets/edusaarthi-dashboard.png" width="100%" alt="Live production status of EduSaarthi and Dhanwala" />
 </a>
 </div>
 
